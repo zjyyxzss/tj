@@ -2,10 +2,14 @@ package com.tianji.learning.service;
 
 import com.tianji.common.domain.dto.PageDTO;
 import com.tianji.common.domain.query.PageQuery;
+import com.tianji.learning.domain.dto.LearningPlanDTO;
 import com.tianji.learning.domain.po.LearningLesson;
 import com.baomidou.mybatisplus.extension.service.IService;
 import com.tianji.learning.domain.vo.LearningLessonVO;
+import com.tianji.learning.domain.vo.LearningPlanPageVO;
+import org.springframework.transaction.annotation.Transactional;
 
+import javax.validation.Valid;
 import java.util.List;
 
 /**
@@ -20,5 +24,12 @@ public interface ILearningLessonService extends IService<LearningLesson> {
 
     void addLessons(Long userId, List<Long> courseIds);
 
+
     PageDTO<LearningLessonVO> queryMyLessons(PageQuery query);
+
+    LearningLesson queryByUserIdAndCourseId(Long userId, Long courseId);
+
+    void createLearningPlans(@Valid LearningPlanDTO planDTO);
+
+    LearningPlanPageVO queryMyPlans(PageQuery query);
 }

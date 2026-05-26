@@ -22,6 +22,8 @@
         <module>tj-trade</module>
         <module>tj-exam</module>
         <module>tj-data</module>
+        <module>tj-remark</module>
+        <module>tj-promotion</module>
     </modules>
     <packaging>pom</packaging>
 
@@ -57,6 +59,7 @@
         <tencent.sdk.vod.version>2.1.5</tencent.sdk.vod.version>
         <xxl-job-version>2.3.1</xxl-job-version>
         <seata-version>1.5.1</seata-version>
+        <spring-ai.version>1.0.0</spring-ai.version>
     </properties>
     <!-- 对依赖包进行管理 -->
     <dependencyManagement>
