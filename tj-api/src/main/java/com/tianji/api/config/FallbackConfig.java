@@ -1,6 +1,8 @@
 package com.tianji.api.config;
 
+import com.tianji.api.client.Promotion.fallback.PromotionClientFallback;
 import com.tianji.api.client.learning.fallback.LearningClientFallback;
+import com.tianji.api.client.remark.fallback.RemarkClientFallback;
 import com.tianji.api.client.trade.fallback.TradeClientFallback;
 import com.tianji.api.client.user.fallback.UserClientFallback;
 import org.springframework.context.annotation.Bean;
@@ -23,4 +25,13 @@ public class FallbackConfig {
         return new UserClientFallback();
     }
 
+    @Bean
+    public RemarkClientFallback remarkClientFallback(){
+        return new RemarkClientFallback();
+    }
+
+    @Bean
+    public PromotionClientFallback promotionClientFallback(){
+        return new PromotionClientFallback();
+    }
 }
